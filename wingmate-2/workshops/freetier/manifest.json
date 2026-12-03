@@ -1,0 +1,43 @@
+{
+  "workshoptitle": "ReAct to OCI Alarms with Resource Analytics",
+  "help": "livelabs-help-analytics_us@oracle.com",
+  "tutorials": [
+    {
+      "title": "Introduction",
+      "filename": "../../introduction/introduction.md"
+    },
+    {
+      "title": "Get Started",
+      "filename": "https://oracle-livelabs.github.io/common/labs/cloud-login/cloud-login.md"
+    },
+    {
+      "title": "Lab 1: Check Wingmate readiness",
+      "description": "Connect the workshop to one disposable VM in your lab compartment.",
+      "filename": "../../check-wingmate-readiness/check-wingmate-readiness.md"
+    },
+    {
+      "title": "Lab 2: Create and register a compute alarm",
+      "description": "Create the real incident that you will investigate throughout the workshop.",
+      "filename": "../../register-compute-alarm/register-compute-alarm.md"
+    },
+    {
+      "title": "Lab 3: Build a read-only ReAct investigator",
+      "description": "Use the results of one tool call to choose what to investigate next.",
+      "filename": "../../build-react-investigator/build-react-investigator.md"
+    },
+    {
+      "title": "Lab 4: Compare affected resources",
+      "description": "Test whether the evidence supports a single-VM incident or a wider pattern.",
+      "filename": "../../compare-affected-resources/compare-affected-resources.md"
+    },
+    {
+      "title": "Lab 5: Verify recovery and test the investigator",
+      "description": "Test whether the investigator changes its conclusion when evidence goes missing.",
+      "filename": "../../verify-recovery/verify-recovery.md"
+    },
+    {
+      "title": "Need Help?",
+      "filename": "https://oracle-livelabs.github.io/common/labs/need-help/need-help-freetier.md"
+    }
+  ]
+}

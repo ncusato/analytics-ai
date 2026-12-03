@@ -1,0 +1,23 @@
+# ReAct to OCI Alarms with Resource Analytics
+
+Standalone Wingmate Part 2 authoring framework. Status: draft, not a deployable workshop. Part 1 remains independent.
+
+- [Workshop details and outline](WORKSHOP-DETAILS.md)
+- [Learner introduction](introduction/introduction.md)
+- [Sources and validation notes](TRACEABILITY.md)
+
+## Preview
+
+From this directory, run `python -m http.server 8000 --bind 127.0.0.1`. Open [the LiveLabs preview](http://127.0.0.1:8000/workshops/freetier/). The loader uses Oracle-hosted assets and needs network access. The directory name follows Part 1 and does not guarantee free service usage.
+
+## Build backlog
+
+1. [Pilot Lab 1](check-wingmate-readiness/check-wingmate-readiness.md) with a returning learner and a fresh tenancy. The readiness SQL and report setup are included. Confirm model access, collection cadence, and setup time.
+2. Deliver the importable Alarm Investigation page, registration SQL, read-only regional Monitoring integration, and self-stopping workload.
+3. Implement the scoped resource, telemetry, and runbook tools; publish a sample runbook and display tool results in APEX. Confirm supported database versions and least-privilege grants.
+4. Ship a labeled peer fixture and a training-only missing-samples filter. Prevent the agent from bypassing that filter through another tool.
+5. Pilot the existing-app and fresh-install paths, capture screenshots, time the labs, and verify cleanup. Run both recovery tests before publishing.
+
+## Acceptance test
+
+Use the same alarm and question twice. Full data must produce a sourced recovery finding. With post-incident samples withheld, the investigator may confirm alarm clearance but must leave CPU recovery unverified.

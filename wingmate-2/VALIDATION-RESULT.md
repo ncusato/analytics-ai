@@ -1,0 +1,42 @@
+# LiveLabs Workshop Validation – wingmate-2
+
+Generated on 2026-12-03T23:49:19.136351+00:00
+
+## Structure Check
+- ✅ Required folders and workshop variants present.
+
+## Manifest Review
+### workshops\freetier\manifest.json
+- ✅ Manifest structure looks good.
+
+## Markdown File Ratings
+### build-react-investigator\build-react-investigator.md
+- ✅ LiveLabs formatting checks passed.
+- ✍️ Lanham score: 4/5
+  - 2 sentence(s) exceed 20 words; tighten wording.
+
+### check-wingmate-readiness\check-wingmate-readiness.md
+- ✅ LiveLabs formatting checks passed.
+- ✍️ Lanham score: 2/5
+  - 6 sentence(s) exceed 20 words; tighten wording.
+  - Contractions found; expand them per Lanham rules.
+  - Heavy nominalization usage; prefer vivid verbs.
+
+### compare-affected-resources\compare-affected-resources.md
+- ✅ LiveLabs formatting checks passed.
+- ✍️ Lanham score: 5/5
+
+### introduction\introduction.md
+- ✅ LiveLabs formatting checks passed.
+- ✍️ Lanham score: 3/5
+  - 1 sentence(s) exceed 20 words; tighten wording.
+  - Heavy nominalization usage; prefer vivid verbs.
+
+### register-compute-alarm\register-compute-alarm.md
+- ✅ LiveLabs formatting checks passed.
+- ✍️ Lanham score: 5/5
+
+### verify-recovery\verify-recovery.md
+- ✅ LiveLabs formatting checks passed.
+- ✍️ Lanham score: 4/5
+  - Heavy nominalization usage; prefer vivid verbs.
