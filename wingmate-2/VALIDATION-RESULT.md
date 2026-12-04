@@ -1,6 +1,6 @@
 # LiveLabs Workshop Validation – wingmate-2
 
-Generated on 2026-12-03T23:49:19.136351+00:00
+Generated on 2026-12-04T06:07:32.323960+00:00
 
 ## Structure Check
 - ✅ Required folders and workshop variants present.
@@ -29,12 +29,14 @@ Generated on 2026-12-03T23:49:19.136351+00:00
 ### introduction\introduction.md
 - ✅ LiveLabs formatting checks passed.
 - ✍️ Lanham score: 3/5
-  - 1 sentence(s) exceed 20 words; tighten wording.
+  - 2 sentence(s) exceed 20 words; tighten wording.
   - Heavy nominalization usage; prefer vivid verbs.
 
 ### register-compute-alarm\register-compute-alarm.md
 - ✅ LiveLabs formatting checks passed.
-- ✍️ Lanham score: 5/5
+- ✍️ Lanham score: 3/5
+  - 7 sentence(s) exceed 20 words; tighten wording.
+  - Heavy nominalization usage; prefer vivid verbs.
 
 ### verify-recovery\verify-recovery.md
 - ✅ LiveLabs formatting checks passed.

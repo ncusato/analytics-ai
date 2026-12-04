@@ -17,14 +17,14 @@ An alarm is a signal, not a diagnosis. A trustworthy investigator cites observat
 ## Workshop outline
 
 1. Check Wingmate readiness (15 minutes)
-2. Create and register a compute alarm (25 minutes)
+2. Create and register a compute alarm (40 minutes)
 3. Build a read-only ReAct investigator (35 minutes)
 4. Compare affected resources (20 minutes)
 5. Verify recovery and test the investigator (25 minutes)
 
 ## Audience and setup
 
-For cloud operators and APEX or database developers. The target is two hours after provisioning. Reuse Part 1 or prepare a fresh tenancy; both paths must converge on the same readiness checkpoint.
+For cloud operators and APEX or database developers. Allow 135 minutes after provisioning as a pilot target. Reuse Part 1 or prepare a fresh tenancy; both paths converge on the same readiness checkpoint.
 
 ## Publication status
 
