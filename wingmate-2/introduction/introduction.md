@@ -6,7 +6,7 @@ A CPU alarm fires on a compute instance. Was this VM the only one running hot? D
 
 Extend Compute Wingmate in Oracle APEX with a read-only incident investigator. OCI Monitoring supplies metric readings and alarm transitions. Resource Analytics identifies the instance and its relationships. A database-native Select AI agent chooses tools and uses their results to decide what to check next. You will compare its incident brief with the evidence in the OCI Console.
 
-**Preview status:** Labs 1 and 2 include the readiness check, APEX alarm registration, and a bounded CPU exercise for a real VM. Labs 3–5 are draft outlines. Live tenancy pilot pending.
+**Preview status:** Labs 1–3 include the readiness check, a real CPU alarm exercise, and a Select AI investigator that displays its tool evidence. Labs 4–5 are draft outlines. Live tenancy pilot pending.
 
 Estimated Workshop Time: 135 minutes after setup (pilot target)
 

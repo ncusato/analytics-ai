@@ -14,7 +14,7 @@ From this directory, run `python -m http.server 8000 --bind 127.0.0.1`. Open [th
 
 1. [Pilot Lab 1](check-wingmate-readiness/check-wingmate-readiness.md) with a returning learner and a fresh tenancy. The readiness SQL and report setup are included. Confirm model access, collection cadence, and setup time.
 2. [Pilot Lab 2](register-compute-alarm/register-compute-alarm.md) in both apps. Learners build an authenticated APEX page, sync real alarm history, and use a VM-checked five-minute workload. Verify compilation, signed Monitoring calls, firing, and recovery in a disposable tenancy.
-3. Implement the scoped resource, telemetry, and runbook tools; publish a sample runbook and display tool results in APEX. Confirm supported database versions and least-privilege grants.
+3. [Pilot Lab 3](build-react-investigator/build-react-investigator.md) with a registered alarm. Check the Select AI team's brief and tool outputs against Metrics Explorer and the firing history. Repeat in a quiet window and with an unregistered alarm.
 4. Ship a labeled peer fixture and a training-only missing-samples filter. Prevent the agent from bypassing that filter through another tool.
 5. Pilot the existing-app and fresh-install paths, capture screenshots, time the labs, and verify cleanup. Run both recovery tests before publishing.
 

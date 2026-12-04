@@ -1,6 +1,6 @@
 # LiveLabs Workshop Validation – wingmate-2
 
-Generated on 2026-12-04T06:07:32.323960+00:00
+Generated on 2026-12-04T06:39:03.454829+00:00
 
 ## Structure Check
 - ✅ Required folders and workshop variants present.
@@ -12,8 +12,11 @@ Generated on 2026-12-04T06:07:32.323960+00:00
 ## Markdown File Ratings
 ### build-react-investigator\build-react-investigator.md
 - ✅ LiveLabs formatting checks passed.
-- ✍️ Lanham score: 4/5
-  - 2 sentence(s) exceed 20 words; tighten wording.
+- ✍️ Lanham score: 1/5
+  - 7 sentence(s) exceed 20 words; tighten wording.
+  - Passive voice detected in 1 instance(s).
+  - Contractions found; expand them per Lanham rules.
+  - Heavy nominalization usage; prefer vivid verbs.
 
 ### check-wingmate-readiness\check-wingmate-readiness.md
 - ✅ LiveLabs formatting checks passed.
