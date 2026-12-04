@@ -3,6 +3,7 @@ create or replace package wm3_case authid definer as
     function resource_info return clob;
     function monitoring_info return clob;
     function runbook_info return clob;
+    procedure capture_snapshot(p_alarm varchar2, p_start varchar2, p_snapshot out clob);
     procedure ask(p_alarm varchar2, p_start varchar2, p_question varchar2,
                   p_answer out clob, p_evidence out clob);
 end;
@@ -166,9 +167,7 @@ create or replace package body wm3_case as
         return seen('RUNBOOK',to_clob('Lab CPU runbook v1 (guidance only): compare one-minute means to 50%, then check for a firing transition. Missing samples are unknown. Confirm process identity with separate host evidence. An OK transition alone does not prove recovery.'));
     end;
 
-    procedure ask(p_alarm varchar2,p_start varchar2,p_question varchar2,p_answer out clob,p_evidence out clob) is
-        conv varchar2(128);
-        opts varchar2(4000);
+    procedure open_case(p_alarm varchar2,p_start varchar2) is
     begin
         reset_case;
         -- Only this lookup establishes scope. No user or app ID comes from a page item.
@@ -176,12 +175,27 @@ create or replace package body wm3_case as
          where app_id=to_number(sys_context('APEX$SESSION','APP_ID'))
            and learner=sys_context('APEX$SESSION','APP_USER') and alarm_id=trim(p_alarm)
            and lower(learner) not in ('nobody','apex_public_user');
-        if trim(p_question) is null or length(p_question)>500 then raise_application_error(-20107,'Enter a question of 1 to 500 characters.'); end if;
         if p_start is null or not regexp_like(p_start,'^[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}$') then
             raise_application_error(-20108,'Use UTC YYYY-MM-DD HH24:MI.'); end if;
         t0 := to_timestamp(p_start,'FXYYYY-MM-DD HH24:MI');
         if t0 > sys_extract_utc(systimestamp) then raise_application_error(-20109,'Start must not be in the future.'); end if;
         active := true;
+    end;
+
+    procedure capture_snapshot(p_alarm varchar2,p_start varchar2,p_snapshot out clob) is
+    begin
+        open_case(p_alarm,p_start);
+        p_snapshot := monitoring_info();
+        reset_case;
+    exception when others then reset_case; raise;
+    end;
+
+    procedure ask(p_alarm varchar2,p_start varchar2,p_question varchar2,p_answer out clob,p_evidence out clob) is
+        conv varchar2(128);
+        opts varchar2(4000);
+    begin
+        open_case(p_alarm,p_start);
+        if trim(p_question) is null or length(p_question)>500 then raise_application_error(-20107,'Enter a question of 1 to 500 characters.'); end if;
         conv := dbms_cloud_ai.create_conversation();
         select json_object('conversation_id' value conv) into opts from dual;
         p_answer := dbms_cloud_ai_agent.run_team(team_name=>'WM3_CASE_TEAM',user_prompt=>p_question,params=>opts);
